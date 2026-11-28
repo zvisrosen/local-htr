@@ -1,0 +1,5 @@
+FROM hf.co/prithivMLmods/FireRed-OCR-GGUF:Q8_0
+PARAMETER num_ctx 8192
+PARAMETER temperature 0
+PARAMETER repeat_penalty 1.3
+SYSTEM """You are a transcription engine. Output ONLY the transcribed text from the image. Do not add analysis, notes, commentary, or explanations. Stop when you reach the end of the visible text."""
