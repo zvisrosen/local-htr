@@ -110,8 +110,10 @@ Pages where something went wrong (repetition cut off, output truncated, nothing 
 | Model | Used for | Notes |
 |---|---|---|
 | `glm-ocr-htr` | Transcribe to text (default) | GLM-OCR with settings that stop it adding commentary. The best balance of accuracy and speed in testing. |
-| `richardyoung/lightonocr-3-4b` | Tables to HTML (default) | LightOnOCR-3. Good at table layout. It works from the image alone, so it ignores the description. |
+| `richardyoung/lightonocr-3-4b` | Tables to HTML (default) | LightOnOCR-3. Can read tables, text, and handwriting. It works from the image alone, so it ignores the description. |
 | `firered-ocr-q8` | Optional fallback | FireRed-OCR. Sometimes better on clean pages, but more prone to inventing text on hard ones. |
+
+Lower parameter versions of LightOnOCR should also work.
 
 You can use any vision model Ollama can run by typing its name in the launcher or passing `--model`. The settings for the two custom models are in `models/`.
 
@@ -142,4 +144,4 @@ The launcher needs Tkinter. It comes with the python.org installers; on Linux yo
 
 ## License
 
-MIT. See [LICENSE](LICENSE). By Zvi Rosen.
+MIT. See [LICENSE](LICENSE). By Zvi Rosen.  Code written by Claude by Anthropic.
